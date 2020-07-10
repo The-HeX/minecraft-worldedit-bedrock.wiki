@@ -8,7 +8,14 @@ This is a program that adds World Edit capabilities inside Minecraft. Specifical
 
 ## What can it do?
 Create geometry
-![](geo.jpg)
+* Box
+* Walls
+* Circle
+* Sphere
+* Merlon
+* Floor
+* Outline
+* Ring
 
 Import Schematics
 ![](schem.jpg)
