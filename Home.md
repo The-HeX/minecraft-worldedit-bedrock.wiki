@@ -12,7 +12,7 @@ Create geometry
 
 Import Schematics
 ![](schem.jpg)
-## How to Use
+## Commands
 | Command | Subcommand | Arguments | Description | Example |
 |---------|------------|-------------|---------|---------|
 |pos         | add          | name  | Adds the players currect position(coordinates) under the name specified.        | |
