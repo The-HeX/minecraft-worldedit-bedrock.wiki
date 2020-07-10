@@ -47,6 +47,3 @@ Import Schematics
 
 
 
-## FAQ
-1. Does this work with Education Edition?
-  No, it seems like they have made some changed to EDU and it does not work with the standard websocket api.
