@@ -18,6 +18,10 @@ Create geometry
 * Ring
 
 Import Schematics
+* download schematics from https://www.minecraft-schematics.com/
+* save the files in the same directory as worldeditor
+* use the list and import command
+
 ![](schem.jpg)
 ## Commands
 | Command | Subcommand | Arguments | Description | Example |
